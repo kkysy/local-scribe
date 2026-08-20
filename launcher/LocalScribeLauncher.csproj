@@ -7,5 +7,6 @@
     <Nullable>enable</Nullable>
     <AssemblyName>LocalScribeLauncher</AssemblyName>
     <RootNamespace>LocalScribeLauncher</RootNamespace>
+    <ApplicationIcon>localscribe.ico</ApplicationIcon>
   </PropertyGroup>
 </Project>
