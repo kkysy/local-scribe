@@ -1,0 +1,33 @@
+# Local Python environment and generated Python files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local application data and desktop metadata
+sessions/*.json
+.reasonix/
+
+# Local media used for manual testing
+test/*
+!test/*.js
+
+# .NET build and publish output
+launcher/bin/
+launcher/obj/
+launcher/publish/
+launcher/publish-*/
+
+# Archives and other local bundles
+*.zip
+
+# Common editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Local environment overrides
+.env
+.env.*
+!.env.example

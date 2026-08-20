@@ -1,0 +1,5 @@
+tiktoken
+huggingface_hub
+soundfile
+av
+git+https://github.com/modelscope/FunASR.git
